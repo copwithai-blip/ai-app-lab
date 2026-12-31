@@ -37,7 +37,7 @@ Full steps are in [WORKFLOW.md](WORKFLOW.md).
 
 ## 📬 Connect
 
-Follow along on Instagram: **@copwithai**
+Follow along on Instagram: **@samayaihq**
 
 ---
 
