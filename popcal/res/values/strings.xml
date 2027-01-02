@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pop Cal</string>
+    <string name="widget_name">Pop Cal · Calendar &amp; Days</string>
+    <string name="widget_desc">Minimal dot-matrix calendar widget with live days countdown</string>
+</resources>

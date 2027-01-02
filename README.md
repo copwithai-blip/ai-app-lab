@@ -19,6 +19,7 @@ Full steps are in [WORKFLOW.md](WORKFLOW.md).
 | App | Description | Status |
 |-----|-------------|--------|
 | [Starter App](index.html) | Simple template to start every new app | ✅ Ready |
+| [Pop Cal](popcal/) | Minimal Nothing-OS calendar & days count Android widget ([APK](popcal/PopCal-v1.0.0.apk)) | ✅ Ready |
 | *More coming soon...* | | 🛠️ Building |
 
 ## 🎯 Goals
